@@ -22,5 +22,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox&logoColor=white)](PORTFOLIO_KAMU)
 
 ---
+![Pac-man](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTdpdDJoeWxqcnUyeXp1NnJ2YXVzNW8xZjdhZDc4amtvOHkxbzUyZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/d9QiBcfzg64Io/giphy.gif)
 
 ⭐️ **Keep coding, keep learning, keep growing!**
